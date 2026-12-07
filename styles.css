@@ -1,0 +1,31 @@
+:root { color-scheme: light; --navy:#102a43; --blue:#176b87; --pale:#eaf4f7; --ink:#172b3a; }
+* { box-sizing:border-box; }
+body { margin:0; background:#f3f7f9; color:var(--ink); font-family:Arial,sans-serif; line-height:1.5; }
+.top { display:flex; align-items:center; gap:12px; padding:18px 20px; background:var(--navy); color:white; }
+.brand-mark { width:42px; height:42px; display:grid; place-items:center; border:2px solid #a9dbe8; border-radius:12px; font-weight:800; }
+.brand { font-size:19px; font-weight:700; }
+.tagline { color:#d5e8ee; font-size:12px; }
+main { max-width:720px; margin:auto; padding:18px; }
+.welcome { padding:24px 20px; border-radius:18px; color:white; background:linear-gradient(135deg,#102a43,#176b87); }
+.eyebrow { font-size:11px; font-weight:700; letter-spacing:1.4px; color:#9ed9e7; }
+h1 { font-size:27px; line-height:1.15; margin:8px 0; }
+.welcome p { margin:8px 0 14px; }
+.offline { display:inline-flex; align-items:center; gap:8px; background:#ffffff1c; padding:7px 11px; border-radius:20px; font-size:12px; }
+.offline span { width:8px; height:8px; border-radius:50%; background:#80e0ae; }
+.panel { margin-top:16px; background:white; border:1px solid #dce7ec; border-radius:16px; padding:18px; }
+label { display:block; font-weight:700; margin-bottom:7px; }
+select { width:100%; padding:13px; border:1px solid #b9cbd4; border-radius:10px; background:white; color:var(--ink); font-size:16px; }
+h2 { margin:18px 0 12px; font-size:20px; }
+.subjects { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.subjects button { text-align:left; padding:14px; border:1px solid #c9dce4; border-radius:12px; background:var(--pale); color:var(--navy); font-size:16px; font-weight:700; }
+.subjects small { display:block; margin-top:4px; color:#527080; font-size:11px; font-weight:400; }
+button { cursor:pointer; }
+.back { border:0; background:transparent; color:var(--blue); font-size:15px; padding:0; }
+.lesson h2 { margin-top:8px; }
+.notice { background:#fff7e6; border-left:4px solid #d69b28; padding:12px; border-radius:8px; margin-top:18px; }
+.notice p { margin-bottom:0; }
+.footer-note { padding:18px 4px; color:#526875; font-size:13px; }
+.footer-note h3 { color:var(--navy); }
+.version { font-size:11px; color:#71838c; }
+[hidden] { display:none !important; }
+@media (max-width:380px) { .subjects { grid-template-columns:1fr; } h1 { font-size:24px; } }

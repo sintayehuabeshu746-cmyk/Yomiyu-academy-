@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <title>Yomiyu Academy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand-mark">YA</div>
+    <div>
+      <div class="brand">Yomiyu Academy</div>
+      <div class="tagline">Learn with purpose. Prepare with confidence.</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <p class="eyebrow">YOUR OFFLINE STUDY SPACE</p>
+      <h1>Welcome to your academy.</h1>
+      <p>Choose your grade and subject. Your learning space is designed to work without an internet connection.</p>
+      <div class="offline"><span></span> Offline-ready app</div>
+    </section>
+
+    <section class="panel">
+      <label for="grade">Choose grade</label>
+      <select id="grade">
+        <option value="9">Grade 9</option>
+        <option value="10">Grade 10</option>
+        <option value="11">Grade 11</option>
+        <option value="12">Grade 12</option>
+      </select>
+      <h2>Subjects</h2>
+      <div class="subjects" id="subjects">
+        <button data-subject="Biology">Biology <small>Life science</small></button>
+        <button data-subject="Chemistry">Chemistry <small>Matter and reactions</small></button>
+        <button data-subject="Physics">Physics <small>Motion and energy</small></button>
+        <button data-subject="Mathematics">Mathematics <small>Problem solving</small></button>
+        <button data-subject="English">English <small>Language skills</small></button>
+      </div>
+    </section>
+
+    <section class="panel lesson" id="lesson" hidden>
+      <button class="back" id="back">‹ Back to subjects</button>
+      <p class="eyebrow" id="lesson-meta"></p>
+      <h2 id="lesson-title"></h2>
+      <p id="lesson-description"></p>
+      <div class="notice">
+        <strong>Content status</strong>
+        <p>This is the starter lesson area. The complete Grade 9–12 textbook-aligned lessons, activities, diagrams and assessments must be added and checked before the academy is considered complete.</p>
+      </div>
+    </section>
+
+    <section class="footer-note">
+      <h3>Built for focused learning</h3>
+      <p>Future modules can include textbook-based lessons, saved progress, revision tests and downloadable study resources.</p>
+      <p class="version">Yomiyu Academy · Version 1.0.0 starter</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

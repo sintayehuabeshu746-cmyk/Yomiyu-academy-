@@ -1,22 +1,27 @@
 # Yomiyu Academy — Android starter project
 
-This project wraps the current offline HTML prototype in a small Android WebView app. The lesson content is bundled inside the app, so the prototype itself does not need an internet connection after installation.
+This is the Android source project for the Yomiyu Academy offline-learning app.
 
-## Current limitations
+## Project structure
 
-- This is a starter prototype, not a finished learning platform.
-- It currently contains sample lessons and sample quizzes for five subjects, not the complete Ethiopian Grade 9–12 curriculum.
-- No APK is included in this ZIP. The APK must be built by the GitHub Actions workflow.
-- The project has not yet been compiled or tested on the user's Infinix X6516 / Android 12. A successful cloud build is not a guarantee of device testing.
+- `app/` — Android application module (required)
+- `app/src/main/AndroidManifest.xml` — Android app declaration
+- `app/src/main/java/` — native Android launcher
+- `app/src/main/assets/` — offline HTML, CSS and JavaScript interface
+- `.github/workflows/build-apk.yml` — GitHub Actions APK build workflow
+- `settings.gradle`, `build.gradle`, `gradle.properties` — Gradle configuration
 
-## Build the APK with GitHub Actions
+## Build an APK on GitHub
 
-1. Create a new GitHub repository for this project.
-2. Upload the contents of this folder (not the outer ZIP folder itself) to the repository's main branch.
+1. Upload the contents of this project folder to the root of your GitHub repository.
+2. Commit the files to the `main` branch.
 3. Open the repository's **Actions** tab.
-4. Select **Build Yomiyu Academy APK**.
-5. Tap **Run workflow** and confirm.
-6. When the run finishes successfully, open that run and download the artifact named **Yomiyu-Academy-debug-apk**.
-7. Extract the downloaded artifact ZIP to obtain `app-debug.apk`.
+4. Select **Build Yomiyu Academy APK** and open the latest run.
+5. When the run succeeds, download the `Yomiyu-Academy-debug-apk` artifact.
+6. Extract the downloaded artifact ZIP and install `app-debug.apk` on an Android device.
 
-The workflow builds a debug APK using Java 17, Gradle 8.9, and Android Gradle Plugin 8.7.3.
+The build uses Java 17, Gradle 8.9 and Android Gradle Plugin 8.7.3.
+
+## Important scope note
+
+This is a working starter foundation, not the finished Grade 9–12 learning platform. The current interface contains subject navigation and placeholder lesson areas. Full curriculum content, textbook alignment, quizzes, progress tracking and further testing must be added before release.
